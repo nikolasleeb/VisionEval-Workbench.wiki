@@ -3,7 +3,7 @@
 Use this page to install VisionEval Workbench 1.0.1 for Windows 11 x64 and connect it to an existing native VisionEval runtime.
 
 > [!NOTE]
-> For complete first-time-user guidance, use the current [Windows User Guide](https://github.com/nikolasleeb/VisionEval-Workbench/blob/main/windows/UserGuide.md). The older screenshot PDF and DOCX describe Windows 1.0.0 and are archived references.
+> For illustrated first-time setup, use the [Windows installation guide](https://github.com/nikolasleeb/VisionEval-Workbench/blob/main/docs/tutorials/VisionEval-Workbench-Installation-Windows-x64.pdf). The [editable Word version](https://github.com/nikolasleeb/VisionEval-Workbench/blob/main/docs/tutorials/VisionEval-Workbench-Installation-Windows-x64.docx) and detailed [Windows User Guide](https://github.com/nikolasleeb/VisionEval-Workbench/blob/main/windows/UserGuide.md) are also available.
 
 ## Requirements
 
