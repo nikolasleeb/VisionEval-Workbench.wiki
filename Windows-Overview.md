@@ -18,9 +18,10 @@ Workbench stores projects, scenarios, packages, logs, and results in its own wor
 
 ## Start here
 
-1. Read the [current Windows User Guide](https://github.com/nikolasleeb/VisionEval-Workbench/blob/main/windows/UserGuide.md).
-2. [Install Workbench and connect the runtime](Windows-Installation-and-Runtime).
-3. Learn the platform workflow in [Using Workbench on Windows](Using-Workbench-on-Windows).
-4. Complete the [scenario walkthrough](https://github.com/nikolasleeb/VisionEval-Workbench/blob/main/docs/tutorials/VisionEval-Workbench-Scenario-Walkthrough.pdf).
+1. Follow the illustrated [Windows installation guide](https://github.com/nikolasleeb/VisionEval-Workbench/blob/main/docs/tutorials/VisionEval-Workbench-Installation-Windows-x64.pdf).
+2. Keep the [Windows User Guide](https://github.com/nikolasleeb/VisionEval-Workbench/blob/main/windows/UserGuide.md) available for operating and troubleshooting detail.
+3. [Install Workbench and connect the runtime](Windows-Installation-and-Runtime).
+4. Learn the platform workflow in [Using Workbench on Windows](Using-Workbench-on-Windows).
+5. Complete the [scenario walkthrough](https://github.com/nikolasleeb/VisionEval-Workbench/blob/main/docs/tutorials/VisionEval-Workbench-Scenario-Walkthrough.pdf).
 
 **Developer path:** [Building the Windows App](Building-the-Windows-App)
